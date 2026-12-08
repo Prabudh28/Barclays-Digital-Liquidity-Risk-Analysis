@@ -27,7 +27,7 @@ Is Barclays holding enough high-quality liquid assets to survive a 30-day stress
 | LCR reported by Barclays | 161% | 172% |
 | LCR under +15% outflow shock | n/a | ≈96.8% (below the 100% floor) |
 
-Figures as reported in the submitted report.
+LCR figures are reproduced exactly by `models/lcr-model-2023-2024.xlsx`. LRA figures are worked in the report appendix.
 
 - The gap between the modelled and reported LCR comes from items the public balance sheet cannot show: regulatory HQLA eligibility and off-balance-sheet treatment.
 - The bank meets the Basel III minimum in the base case, but a moderate outflow shock pushes it below 100%, so the buffer is thinner than the headline ratio suggests.
@@ -43,9 +43,8 @@ Figures as reported in the submitted report.
 
 | Path | Contents |
 |---|---|
-| `report/barclays-liquidity-risk-report.pdf` | Full report (23 pages) |
-| `models/lcr-model-2023-2024.xlsx` | HQLA, run-off and LCR workings for both years |
-| `models/lagged-reserve-accounting.xlsx` | LRA reserve calculations |
+| `report/barclays-liquidity-risk-report.pdf` | Full report (23 pages), including LRA workings |
+| `models/lcr-model-2023-2024.xlsx` | HQLA, run-off, inflow and LCR workings for both years |
 
 **Source data:** [Barclays PLC Annual Reports 2023 and 2024](https://home.barclays/investor-relations/reports-and-events/annual-reports/) (not stored in this repo).
 
