@@ -1,45 +1,54 @@
-# Barclays-Digital-Liquidity-Risk-Analysis
-MSc FinTech project: Basel III liquidity risk analysis and Barclay's digital-transformation strategy, including LCR &amp; Lagged Reserve Accounting modelling, stress-tests, and blockchain/AI risk-management recommendations
+# Barclays: Basel III Liquidity Risk & Digital Transformation
 
+MSc FinTech project (Banking Technology module, University of Westminster, 2025). It models Barclays PLC's short-term liquidity under Basel III from the 2023 and 2024 annual reports, stress-tests it, and recommends where AI, cloud and blockchain could strengthen liquidity risk management and regulatory reporting.
 
-# Strategic Risk Assessment and Digital Transformation – Barclays (Academic Project, 2025)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Basel III](https://img.shields.io/badge/Basel%20III-LCR%20%7C%20HQLA-1f4e79?style=for-the-badge)
 
-## Goal
-Make **digital recommendations** to enhance Barclays' **liquidity risk management** and **regulatory compliance** according to Basel III.
+## Problem
 
-## Background
+Is Barclays holding enough high-quality liquid assets to survive a 30-day stress period, how sensitive is that buffer to a deposit run, and which technology investments would make liquidity monitoring faster and more reliable?
 
-This study examines the **Annual Reports of Barclays PLC (2023 & 2024)** and frames the advisory work framework.
-- **Evaluation of liquidity risk** (Lagged Reserve Accounting and Liquidity Coverage Ratio)
-- **Digital transformation** opportunities in risk & compliance.
+## Approach
 
-This assignment was produced as an integral assignment of the **Banking Technology (7FNCE031W.2)** module of the MSc FinTech programme at Westminster Business School.
+1. **Lagged Reserve Accounting (LRA):** reserve requirement from average daily balances, base reserve and final reserve for each year.
+2. **Liquidity Coverage Ratio (LCR):** built HQLA from balance-sheet items with Basel III haircuts (Level 1 at 100%, Level 2A at 85%, Level 2B at 50%) and checked the 40% / 15% caps. Net outflows use deposit run-off rates by depositor type (banks, commercial, UK and international consumers), with inflows capped at 75% of outflows.
+3. **Stress test:** shocked cash outflows by +15% with HQLA held constant.
+4. **Strategy:** mapped the results to mitigation options and a digital roadmap.
 
-## ☕ Main Analysis
-### 1. Liquidity Risk Modeling
- Lagged Reserve Accounting (LRA):
-- 2023: Average Daily £53.9 bn | Base Reserve £8.09 bn | Final Reserve £7.09 bn
-- 2024: Average Daily £56.1 billion | Base Reserve £8.42 billion | Final Reserve £6.42 billion.
+## Results
 
-Liquidity Coverage Ratio (LCR
-- Base-case LCR grew from **102% (2023)** to **111% (2024)** in our projections.
-- Barclays' own Reported ratios were higher (161% → 172%) as a result of regulatory HQLA provisions and off-balance-sheet treatments.
+| Metric | 2023 | 2024 |
+|---|---|---|
+| Average daily balance (LRA) | £53.9bn | £56.1bn |
+| Base reserve | £8.09bn | £8.42bn |
+| Final reserve | £7.09bn | £6.42bn |
+| Base-case LCR (own model) | 102% | 111% |
+| LCR reported by Barclays | 161% | 172% |
+| LCR under +15% outflow shock | n/a | ≈96.8% (below the 100% floor) |
 
-Scenario Stress-Test
-- +15% cash outflow shock lowers LCR to ~96.8% (below Basel III floor), demonstrating possible weakness in extreme distress conditions.
+Figures as reported in the submitted report.
 
-### 2. Risk Mitigation & Digital Strategy
-Diversified funding sources and increased HQLA cushions (2022-24).
-* **Liquidity forecasting led by machine learning** and **cloud-based real-time reserve.
-* Provided **blockchain-driven AML and inter-bank payment products** for enhanced compliance and operational efficiencies.
+- The gap between the modelled and reported LCR comes from items the public balance sheet cannot show: regulatory HQLA eligibility and off-balance-sheet treatment.
+- The bank meets the Basel III minimum in the base case, but a moderate outflow shock pushes it below 100%, so the buffer is thinner than the headline ratio suggests.
 
-### 3. Strategic Recommendations
-Upgrade risk systems to Basel III end-game standards compliance.
-Utilize blockchain and AI for real-time analytics of liquidity and automated regulatory reporting.
-* Improve contingency funding and stress-testing frameworks.
+## Recommendations
 
-##  Tools & Skills
-* **Data**: Barclays Annual Reports 2023 & 2024, LCR/LRA excel models, internal.
-* **Tech**: Excel, Python/R (optional), Basel III compliance standards, stress-testing practices.
+- **ML-driven liquidity forecasting** and cloud-based, real-time reserve monitoring.
+- **Blockchain** for AML checks and inter-bank payments, to cut reconciliation time and improve auditability.
+- **Automated regulatory reporting** aligned with the Basel III end-game standards.
+- **Stronger contingency funding plans**, with more frequent stress testing and more diversified funding.
 
-  
+## Files
+
+| Path | Contents |
+|---|---|
+| `report/barclays-liquidity-risk-report.pdf` | Full report (23 pages) |
+| `models/lcr-model-2023-2024.xlsx` | HQLA, run-off and LCR workings for both years |
+| `models/lagged-reserve-accounting.xlsx` | LRA reserve calculations |
+
+**Source data:** [Barclays PLC Annual Reports 2023 and 2024](https://home.barclays/investor-relations/reports-and-events/annual-reports/) (not stored in this repo).
+
+## Skills
+
+Basel III liquidity regulation (LCR, HQLA, run-off rates) · Lagged Reserve Accounting · stress testing · financial modelling in Excel · reading bank annual reports · fintech strategy
